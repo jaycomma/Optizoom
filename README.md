@@ -1,0 +1,1 @@
+Zoom mod for Minecraft 1.21.8 -> FABRIC ONLY (for now), takes the zoom function very similar to optifine and adds it to modern minecraft, and it works with sodium! (DO NOT USE WITH OPTIFINE THAT WOULD BE DUMB)
